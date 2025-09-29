@@ -1,0 +1,30 @@
+{
+  "latitude": 20.552428285969526,
+  "longitude": 78.86933793517518,
+  "state": "Maharashtra",
+  "district": "Hinganghat",
+  "soil": {
+    "latitude": 20.552428285969526,
+    "longitude": 78.86933793517518,
+    "depth": "0-5cm",
+    "SOC_g_per_kg": 13.3,
+    "Estimated_N_g_per_kg": 1.11,
+    "bdod": 1.63,
+    "cfvo": 14.5,
+    "clay": 44.6,
+    "silt": 34.7,
+    "sand": 20.7,
+    "ocd": 207,
+    "cec": 410
+  },
+  "weather": {
+    "temperature_c": 29.6,
+    "precipitation_mm_per_h": null,
+    "humidity_pct": 75,
+    "wind_m_s": 1.9
+  },
+  "soil_moisture": {
+    "sm_surface": 0.5193340181730709,
+    "sm_rootzone": 0.5365642697565595
+  }
+}

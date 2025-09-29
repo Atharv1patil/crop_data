@@ -1310,6 +1310,9 @@ export default function CropRecommendationPage() {
                                     src={option.image}
                                     alt={option.label}
                                     className="w-6 h-6 rounded-full object-cover"
+                                    width={24}
+                                    height={24}
+                              
                                   />
                                   <div>
                                     <div>{option.label}</div>
